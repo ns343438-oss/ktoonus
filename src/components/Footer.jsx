@@ -7,7 +7,7 @@ const Footer = () => {
             <div className="max-w-[1200px] mx-auto px-4">
                 {/* Top: Links */}
                 <div className="flex flex-wrap justify-center gap-x-8 gap-y-2 text-[13px] text-gray-500 font-bold mb-6">
-                    <a href="#" className="hover:text-black transition-colors">About KTOON</a>
+                    <a href="https://www.millie.town/" target="_blank" rel="noopener noreferrer" className="hover:text-black transition-colors">About KTOON</a>
                     <a href="#" className="hover:text-black transition-colors">Terms of Use</a>
                     <a href="#" className="hover:text-black transition-colors">Privacy Policy</a>
                     <a href="#" className="hover:text-black transition-colors text-gray-800">Youth Protection Policy</a>
